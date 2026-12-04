@@ -1,0 +1,23 @@
+class Solution {
+    public int distinctAverages(int[] nums) {
+        int n=nums.length;
+        Arrays.sort(nums);
+        int start=0;
+        int end=n-1;
+        int count=0;
+        HashSet<Float> set=new HashSet<>();
+        while(start<end)
+        {
+            float avg=(nums[start]+nums[end])/2.0f;
+            set.add(avg);
+            start++;
+            end--;
+        }
+        return set.size();
+
+        
+            
+        
+        
+    }
+}
