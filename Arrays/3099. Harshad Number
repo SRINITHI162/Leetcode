@@ -1,0 +1,18 @@
+class Solution {
+    public int sumOfTheDigitsOfHarshadNumber(int x) {
+        int b=x;
+        int a=0;
+        while(x>0)
+        {
+            int digit=x%10;
+            a=a+digit;
+            x=x/10;
+        }
+        if(b%a==0)
+        {
+            return a;
+        }
+        return -1;
+        
+    }
+}
