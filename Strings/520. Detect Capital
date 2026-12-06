@@ -1,0 +1,27 @@
+class Solution {
+    public boolean detectCapitalUse(String word) {
+        
+        int ucount=0;
+        for(int i=0;i<word.length();i++)
+        {
+            char ch=word.charAt(i);
+            if(Character.isUpperCase(ch))
+            {
+                ucount++;
+            }
+        }
+        if(ucount==word.length())
+        {
+            return  true;
+        }
+        if(ucount==0)
+        {
+            return true;
+        }
+        if(Character.isUpperCase(word.charAt(0)) && word.substring(1).equals(word.substring(1).toLowerCase()))
+        {
+            return true;
+        }
+        return false;
+    }
+}
