@@ -1,0 +1,20 @@
+class Solution {
+    public boolean checkGoodInteger(int n) {
+        int squaresum=0;
+        int digitsum=0;
+        while(n>0)
+        {
+            int digit=n%10;
+            digitsum+=digit;
+            squaresum+=digit*digit;
+            n=n/10;
+        }
+        int s=squaresum-digitsum;
+        if(s>=50)
+        {
+            return true;
+        }
+        return false;
+        
+    }
+}
