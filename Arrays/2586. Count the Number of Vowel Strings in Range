@@ -1,0 +1,18 @@
+class Solution {
+    public int vowelStrings(String[] words, int left, int right) {
+        int n=words.length;
+        int count=0;
+        for(int i=left;i<=right;i++)
+        {
+            int l=words[i].length()-1;
+            char ch1=words[i].charAt(0);
+            char ch2=words[i].charAt(l);
+            if("aeiou".indexOf(ch1)!=-1 && "aeiou".indexOf(ch2)!=-1)
+            {
+                count++;
+            }
+        }
+        return count;
+        
+    }
+}
